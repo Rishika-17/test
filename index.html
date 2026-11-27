@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1 {
+            height: 100px;
+            width: 150px;
+            background-color: aquamarine;
+            color: blueviolet;
+            margin: 10px;
+
+        }
+
+        #box2 {
+            height: 100px;
+            width: 200px;
+            background-color: cornflowerblue;
+            color: brown;
+            margin: 10px;
+        }
+
+        .model {
+            height: 100px;
+            width: 200px;
+            background-color: lawngreen;
+            color: crimson;
+            margin: 30px;
+            padding: 100px;
+            border: 2mm solid blue;
+
+
+        }
+
+        img {
+            float: left;
+            margin: 10px;
+        }
+
+        .clear {
+            float: right;
+        }
+
+        .paragraph {
+            clear: right;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- section-c -->
+    <h1>Welcome to css. This is h1 tag</h1>
+    <h2>Welcome to css. This is h2 tag</h2>
+    <h3>Welcome to css. This is h3 tag</h3>
+    <h4>Welcome to css. This is h4 tag</h4>
+    <h5>Welcome to css. This is h5 tag</h5>
+    <h6>Welcome to css. This is h6 tag</h6>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam temporibus dolorum consequuntur consectetur
+        sapiente, sed doloribus est inventore ratione fugiat, iusto ab ipsa aliquam, nihil nostrum? Rerum illo nemo
+        dolor, debitis ab dolore sapiente expedita eaque iusto, incidunt necessitatibus quasi repellat tempora quo qui
+        corporis ut asperiores aliquid, aperiam natus odio delectus distinctio? Consequatur perferendis fuga voluptate
+        suscipit recusandae odit quod quibusdam? Et natus, magnam optio quam earum quasi dignissimos hic aspernatur
+        minima dolorem cupiditate consectetur id deserunt soluta quas quo inventore eligendi! Facere minima ipsa
+        adipisci perspiciatis pariatur consequuntur culpa esse iusto sapiente! Nostrum rerum ab quisquam temporibus
+        enim.</p>
+
+    <pre>
+         Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla neque minima modi cupiditate laboriosam
+         deleniti, minus magni illo voluptatem! Explicabo, autem. Quisquam, itaque molestiae dolorem reprehender
+         it recusandae odio consequatur, vitae tempora neque placeat adipisci, eos repellendus obcaecati illum?
+         Aperiam sequi doloremque saepe tenetur distinctio alias, amet voluptatibus veniam consequatur laudantium 
+         corporis nisi, veritatis, quam cum nihil nam. Consectetur distinctio officia corporis harum modi veniam 
+         quas nobis accusamus sunt atque totam officiis doloribus velit, aspernatur cum natus deleniti maxime 
+         explicabo exercitationem a quasi optio. Reiciendis ad asperiores fugit corporis explicabo reprehenderit
+         dignissimos? Iste dolores cumque accusamus dignissimos, ea magni natus autem?
+        </pre>
+
+    <p><b>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</b></p>
+    <p><i>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reprehenderit, exercitationem.</i></p>
+    <hr>
+    <hr>
+
+
+    <h3>Student Details</h3>
+    <table border="">
+
+        <tr>
+            <th>Student ID</th>
+            <th>Student Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Rishika</td>
+            <td>Phthon</td>
+            <td>80</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Deepika</td>
+            <td>Java</td>
+            <td>75</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Mamatha</td>
+            <td>SQL</td>
+            <td>60</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Ravi</td>
+            <td>Python</td>
+            <td>78</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Shiva</td>
+            <td>Java</td>
+            <td>65</td>
+        </tr>
+
+    </table>
+    <br><br>
+    <hr>
+    <hr>
+
+
+
+    <div class="registration">
+
+        <h2>Student Registration</h2>
+
+        <form>
+            <fieldset>
+                <br>
+
+                <div class="form-row">
+                    <b><label for="name">Full Name:</label></b>
+                    <input type="text" id="name" required placeholder="Enter Your Name">
+                </div>
+
+                <br>
+
+                <div class="form-row">
+                    <b><label for="email">Email:</label></b>
+                    <input type="text" id="email" required pattern="[a-zA-Z0-9]+@[a-zA-Z0-9]+\.[a-zA-Z]{2,}"
+                        placeholder="Enter Your email">
+                </div>
+
+                <br>
+
+                <div class="form-row">
+                    <b><label for="password">password:</label></b>
+                    <input type="text" id="password" required pattern="[a-zA-Z0-9]" placeholder="Enter Your password">
+                </div>
+
+                <br>
+
+                <div class="form-row">
+                    <b><label>Gender:</label></b>
+
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <input type="radio" name="gender"> Other
+                </div>
+
+                <br>
+
+                <div class="form-row">
+                    <b><label>Course:</label></b>
+
+                    <select name="course">
+                        <option value="">--select course--</option>
+                        <option value="">Python</option>
+                        <option value="">Java</option>
+                        <option value="">SQL</option>
+                        <option value="">HTML</option>
+                        <option value="">CSS</option>
+                        <option value="">C++</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <button type="submit">Submit</button>
+            </fieldset>
+
+            <br>
+
+        </form>
+
+        <br><br>
+        <hr>
+        <hr>
+        <br><br>
+
+
+        <header>
+            <h1>
+                Welcome to 10000 coders website.
+            </h1>
+        </header>
+
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#course">Courses</a>
+            <a href="#registration">Registration</a>
+        </nav>
+
+        <main>
+            <section id="Home">
+                <h2>
+                    Home
+                </h2>
+                <p>
+                    Welcome to 10000 coders.
+                </p>
+            </section>
+
+            <section id="About">
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sequi dolore tempore nostrum fugiat
+                    voluptate corporis, quia, dolores quasi consectetur quisquam eos, recusandae quaerat ullam fugit a
+                    iusto alias. Quam, officiis?</p>
+            </section>
+
+            <section id="course">
+                <h2>Courses</h2>
+                <pre>
+                    Python
+                    JavaScript
+                    HTML
+                    SQL
+                    Java
+                </pre>
+            </section>
+
+            <section id="registration"></section>
+            <h2>Registration</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus molestiae odio explicabo sit
+                consequatur nesciunt debitis ratione commodi porro totam.</p>
+        </main>
+
+
+        <footer>
+            <div class="copyright">
+                copyright 2026 10000 coders. All Rights Reserved.
+            </div>
+        </footer>
+
+        <br><br>
+        <hr>
+        <hr>
+        <br><br>
+
+        <!-- section-D -->
+
+
+       
+        <div class="box1">class selector</div>
+        <br>
+        <div id="box2">id selector</div>
+        <br>
+
+
+        <br>
+        <hr>
+        <hr>
+        <br><br>
+
+
+        <div class="model">Box model</div>
+
+        <br><br>
+        <hr>
+        <hr>
+        <br><br>
+
+
+        <h2>CSS Float</h2>
+        <br>
+        <img src="10k logr.png" height="200px" width="400px" alt="">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, temporibus cupiditate ad sit iusto
+            maiores, voluptatem aperiam quos tempora atque dolor fugiat. Dignissimos accusamus blanditiis ratione
+            nostrum, fuga doloribus porro, itaque, et commodi amet cumque adipisci eos molestias veritatis dolorem
+            repellendus culpa eum praesentium modi ullam quasi debitis. Est maiores, odit nihil in distinctio blanditiis
+            totam perspiciatis aliquid, modi placeat fugiat iusto minus, assumenda pariatur optio aperiam esse
+            reiciendis dignissimos iste obcaecati illum? Deserunt fugit, nihil, aliquam labore earum, beatae in adipisci
+            quos quod expedita explicabo perspiciatis tenetur rem. Sequi veniam nisi tempore. Eius fugit ea nihil. Quod,
+            mollitia a! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odit nobis voluptates, minima culpa
+            possimus ducimus facere reiciendis, tempora distinctio soluta iusto ab cumque nam ea architecto numquam enim
+            voluptatibus labore aperiam quod? Modi nulla aut obcaecati rerum delectus, id necessitatibus maiores? A
+            culpa numquam dolorum rem neque quas commodi laboriosam reprehenderit atque! Voluptatem vitae qui debitis?
+            Fugiat, deleniti quibusdam laboriosam repudiandae ab tempora nisi magni, accusantium eligendi enim commodi
+            iure ratione hic ipsam autem dolorem. Perferendis sit facilis autem asperiores, quam, rem ut libero hic
+            neque temporibus natus vitae molestiae, quisquam laudantium quia nemo ducimus? Dicta expedita totam
+            molestiae accusantium?
+        </p>
+
+        <br><br>
+        <hr>
+        <hr>
+        <br><br>
+
+        <h2>CSS Clear</h2>
+        <br>
+        <div class="clear">
+            <img src="10k logr.png" alt="">
+        </div>
+
+        <p class="paragraph">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cupiditate consequatur tempora
+            nulla minus
+            pariatur illum vitae asperiores labore quo maxime non similique exercitationem perspiciatis amet
+            voluptate totam laborum laboriosam, iste tenetur dicta iusto quas eaque dignissimos quae. Facilis
+            officia eveniet dolores obcaecati in tempore reiciendis esse, minus illum quam sequi?</p>
+
+
+
+        <br><br>
+        <hr>
+        <hr>
+        <br><br>
+
+
+        
+
+</body>
+
+</html>
